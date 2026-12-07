@@ -1,15 +1,3 @@
-- repo: aur
-  srcname: discordo-git
-  binname: discordo-git
-  visiblename: discordo-git
-  version: r119.795d557
-  origversion: r119.795d557-3
-  status: rolling
-  summary: A lightweight and feature-rich terminal-based Discord client
-  maintainers:
-    - lexisother@aur
-  licenses:
-    - GPL-3.0-or-later
 - repo: freebsd
   srcname: net-im/discordo
   binname: discordo
@@ -22,6 +10,18 @@
     - lcook@freebsd.org
   categories:
     - net-im
+- repo: aur
+  srcname: discordo-git
+  binname: discordo-git
+  visiblename: discordo-git
+  version: r119.795d557
+  origversion: r119.795d557-3
+  status: rolling
+  summary: A lightweight and feature-rich terminal-based Discord client
+  maintainers:
+    - lexisother@aur
+  licenses:
+    - GPL-3.0-or-later
 - repo: gentoo_ovl_guru
   srcname: net-im/discordo
   visiblename: net-im/discordo
@@ -164,6 +164,18 @@
     - ayfpan@ucla.edu
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: discordo
+  visiblename: discordo
+  version: 0-unstable-2026-08-18
+  origversion: null
+  status: noscheme
+  summary: Lightweight, secure, and feature-rich Discord terminal client
+  maintainers:
+    - arianxdehghani@gmail.com
+    - ayfpan@ucla.edu
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_unstable
   srcname: discordo
   visiblename: discordo
@@ -180,7 +192,7 @@
   srcname: discordo
   binname: discordo
   visiblename: discordo
-  version: 2026.11.14+gc9d6d44f
+  version: 2026.11.17+g976d7584
   origversion: null
   status: noscheme
   summary: A lightweight, secure, and feature-rich Discord terminal client
