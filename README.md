@@ -28,22 +28,22 @@ Total: **18,384** lines of code across **137** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,914 · **Forks**: 245 · **Open issues**: 372 · **Contributors**: 41
+- **Stars**: 5,915 · **Forks**: 244 · **Open issues**: 372 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 331 · **Open PRs**: 15 · **Closed issues**: 347 · **Open issues**: 25 · **Commits**: 1780
+- **Releases**: 0 · **Merged PRs**: 330 · **Open PRs**: 14 · **Closed issues**: 347 · **Open issues**: 25 · **Commits**: 1780
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 2 | 1 | 3 | 0 | 5 |
-| last60d | 2026-10-08 | 0 | 12 | 9 | 7 | 1 | 88 |
-| 90d | 2026-09-08 | 0 | 16 | 9 | 7 | 1 | 186 |
-| last180d | 2026-06-10 | 0 | 31 | 11 | 18 | 3 | 300 |
-| 360d | 2025-12-12 | 0 | 92 | 13 | 43 | 5 | 539 |
-| last720d | 2024-12-17 | 0 | 157 | 15 | 134 | 15 | 953 |
+| 30d | 2026-11-08 | 0 | 1 | 1 | 1 | 0 | 5 |
+| last60d | 2026-10-09 | 0 | 12 | 9 | 7 | 1 | 88 |
+| 90d | 2026-09-09 | 0 | 16 | 9 | 7 | 1 | 186 |
+| last180d | 2026-06-11 | 0 | 29 | 10 | 17 | 3 | 299 |
+| 360d | 2025-12-13 | 0 | 91 | 12 | 43 | 5 | 538 |
+| last720d | 2024-12-18 | 0 | 156 | 14 | 133 | 14 | 953 |
 
 ## Improve this data
 
@@ -54,4 +54,4 @@ Install metadata for discordo lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:30:06Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:07:50Z._
