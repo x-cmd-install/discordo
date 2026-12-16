@@ -28,7 +28,7 @@ Total: **18,384** lines of code across **137** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,925 · **Forks**: 247 · **Open issues**: 372 · **Contributors**: 41
+- **Stars**: 5,924 · **Forks**: 247 · **Open issues**: 372 · **Contributors**: 41
 
 ## Totals (cumulative)
 
@@ -38,12 +38,12 @@ Total: **18,384** lines of code across **137** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 11 | 7 | 5 | 1 | 50 |
-| 90d | 2026-09-16 | 0 | 15 | 9 | 7 | 1 | 184 |
-| last180d | 2026-06-18 | 0 | 29 | 10 | 15 | 3 | 294 |
-| 360d | 2025-12-20 | 0 | 92 | 12 | 38 | 5 | 531 |
-| last720d | 2024-12-25 | 0 | 157 | 14 | 132 | 14 | 946 |
+| 30d | 2026-11-16 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 11 | 7 | 5 | 1 | 50 |
+| 90d | 2026-09-17 | 0 | 15 | 9 | 7 | 1 | 184 |
+| last180d | 2026-06-19 | 0 | 29 | 10 | 15 | 3 | 294 |
+| 360d | 2025-12-21 | 0 | 91 | 12 | 38 | 5 | 531 |
+| last720d | 2024-12-26 | 0 | 157 | 14 | 132 | 14 | 946 |
 
 ## Improve this data
 
@@ -54,4 +54,4 @@ Install metadata for discordo lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:09:56Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:13:47Z._
