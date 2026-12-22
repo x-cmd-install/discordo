@@ -1,15 +1,3 @@
-- repo: freebsd
-  srcname: net-im/discordo
-  binname: discordo
-  visiblename: net-im/discordo
-  version: g20220909
-  origversion: g20220909_42
-  status: noscheme
-  summary: Lightweight, secure, and feature-rich Discord terminal client
-  maintainers:
-    - lcook@freebsd.org
-  categories:
-    - net-im
 - repo: aur
   srcname: discordo-git
   binname: discordo-git
@@ -22,6 +10,18 @@
     - lexisother@aur
   licenses:
     - GPL-3.0-or-later
+- repo: freebsd
+  srcname: net-im/discordo
+  binname: discordo
+  visiblename: net-im/discordo
+  version: g20220909
+  origversion: g20220909_43
+  status: noscheme
+  summary: Lightweight, secure, and feature-rich Discord terminal client
+  maintainers:
+    - ports@freebsd.org
+  categories:
+    - net-im
 - repo: gentoo_ovl_guru
   srcname: net-im/discordo
   visiblename: net-im/discordo
