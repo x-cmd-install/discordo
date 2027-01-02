@@ -192,9 +192,21 @@
   srcname: discordo
   binname: discordo
   visiblename: discordo
-  version: 2026.11.17+g976d7584
+  version: 2026.12.29+g8d7e7545
   origversion: null
   status: noscheme
   summary: A lightweight, secure, and feature-rich Discord terminal client
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: discordo-git
+  binname: discordo-git
+  visiblename: discordo-git
+  version: r119.795d557
+  origversion: r119.795d557-3
+  status: rolling
+  summary: A lightweight and feature-rich terminal-based Discord client
+  maintainers:
+    - lexisother@aur
+  licenses:
+    - GPL-3.0-or-later

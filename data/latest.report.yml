@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T08:07:57Z
+  collectedAt: 2027-01-02T07:30:01Z
 timeline:
   created: 2021-07-17
   lastCommit: 2026-12-29
@@ -27,7 +27,7 @@ language:
 totalBytes: 442019
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 2
@@ -35,7 +35,7 @@ recent:
     openIssue: 0
     commit: 1
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 3
     openPR: 6
@@ -43,7 +43,7 @@ recent:
     openIssue: 0
     commit: 19
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 13
     openPR: 11
@@ -51,7 +51,7 @@ recent:
     openIssue: 1
     commit: 118
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 29
     openPR: 12
@@ -59,7 +59,7 @@ recent:
     openIssue: 3
     commit: 285
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 85
     openPR: 13
@@ -67,13 +67,13 @@ recent:
     openIssue: 4
     commit: 510
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 153
     openPR: 15
     closedIssue: 131
     openIssue: 14
-    commit: 940
+    commit: 936
 total:
   release: 0
   mergedPR: 331
@@ -83,7 +83,7 @@ total:
   commit: 1781
 ---
 path: /home/runner/.x-repo/github.com/ayn2op/discordo
-collectedAt: 2027-01-01T08:08:00Z
+collectedAt: 2027-01-02T07:30:02Z
 loc:
   Go:
     code: 18415
